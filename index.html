@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BookVault — Discover Your Next Read</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="grain"></div>
+
+  <div class="banner">
+    <img src="images/top page van gogh image.png" alt="The Starry Night by Vincent van Gogh" class="banner-img" />
+  </div>
+
+  <header>
+    <div class="logo">📖 BookVault</div>
+    <p class="tagline">Discover millions of books — free, instant, no sign-up</p>
+  </header>
+
+  <main>
+    <section class="search-section">
+      <div class="search-bar-wrapper">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search by title, author, or topic..."
+          autocomplete="off"
+        />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div class="filters">
+        <label>Sort by:</label>
+        <select id="sortSelect">
+          <option value="relevance">Most Relevant</option>
+          <option value="new">Newest First</option>
+          <option value="old">Oldest First</option>
+          <option value="title">Title A–Z</option>
+        </select>
+
+        <label>Filter by year:</label>
+        <select id="yearFilter">
+          <option value="all">All Years</option>
+          <option value="2020">2020 and later</option>
+          <option value="2010">2010 and later</option>
+          <option value="2000">2000 and later</option>
+          <option value="1990">1990 and later</option>
+          <option value="before1990">Before 1990</option>
+        </select>
+
+        <label>Has cover:</label>
+        <select id="coverFilter">
+          <option value="all">All</option>
+          <option value="yes">With cover only</option>
+        </select>
+      </div>
+    </section>
+
+    <div id="statusMsg" class="status-msg"></div>
+
+    <div id="results" class="results-grid"></div>
+
+    <div id="pagination" class="pagination"></div>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Powered by <a href="https://openlibrary.org/developers" target="_blank">Open Library API</a> — free & open source 🌍</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
